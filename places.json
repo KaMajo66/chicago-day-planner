@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "ridmans",
+    "name": "Ridman’s Coffee",
+    "area": "Uptown / Ravenswood",
+    "address": "4758 N Clark St 60640, Chicago, IL",
+    "category": "Café",
+    "cost": "free",
+    "hours": {
+      "0": [
+        420,
+        900
+      ],
+      "1": [
+        420,
+        900
+      ],
+      "2": [
+        420,
+        900
+      ],
+      "3": [
+        420,
+        900
+      ],
+      "4": [
+        420,
+        900
+      ],
+      "5": [
+        420,
+        900
+      ],
+      "6": [
+        420,
+        900
+      ]
+    },
+    "description": "Neighborhood coffeehouse; your Sunday morning spot.",
+    "access": "Explicit open-door policy: sit, warm up, use the restroom or get water without buying anything. Community Card may cover food or drinks. Hours from directory; confirm with venue.",
+    "url": "https://www.ridmanscoffee.com/new-page-2",
+    "amenities": [
+      "Restroom",
+      "Seating"
+    ],
+    "checked": "2026-12-07",
+    "hoursSource": "https://www.localbean.com/shop/ridman-s-coffee-chicago-illinois",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "timeline",
+    "name": "TimeLine Theatre Bar & Café",
+    "area": "Uptown",
+    "address": "5035 N Broadway 60640, Chicago, IL",
+    "category": "Café / arts",
+    "cost": "purchase",
+    "hours": null,
+    "description": "Community gathering space; venue explicitly welcomes laptop work.",
+    "access": "Weekly hours vary; check the café schedule. No-purchase policy not confirmed.",
+    "url": "https://timelinetheatre.com/bar-cafe/",
+    "amenities": [
+      "Laptop-friendly"
+    ],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "vinyl",
+    "name": "TimeLine Theatre — Vinyl DJ Night",
+    "area": "Uptown",
+    "address": "5035 N Broadway 60640, Chicago, IL",
+    "category": "Free event",
+    "cost": "free",
+    "hours": null,
+    "description": "Monthly all-vinyl DJ evening, December through June.",
+    "access": "First Sunday of each month, 5:30–9 PM; free admission. Confirm event before leaving. Food and drinks optional purchases.",
+    "url": "https://timelinetheatre.com/events/vinyl-night/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "event": {
+      "start": "2026-12-01",
+      "end": "2027-06-30",
+      "weekday": 0,
+      "ordinal": 1,
+      "hours": [
+        1050,
+        1260
+      ]
+    },
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "everybodys",
+    "name": "Everybody’s Coffee",
+    "area": "Uptown",
+    "address": "935 W Wilson Ave 60640, Chicago, IL",
+    "category": "Café",
+    "cost": "purchase",
+    "hours": {
+      "0": [
+        480,
+        900
+      ],
+      "1": [
+        480,
+        900
+      ],
+      "2": [],
+      "3": [
+        480,
+        900
+      ],
+      "4": [
+        480,
+        900
+      ],
+      "5": [
+        480,
+        900
+      ],
+      "6": [
+        480,
+        900
+      ]
+    },
+    "description": "Community-focused neighborhood coffeehouse.",
+    "access": "No-purchase policy not confirmed.",
+    "url": "https://everybodyscoffee.com/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "nabala",
+    "name": "Nabala Cafe",
+    "area": "Uptown",
+    "address": "4660 N Broadway 60640, Chicago, IL",
+    "category": "Café",
+    "cost": "purchase",
+    "hours": {
+      "0": [
+        420,
+        1320
+      ],
+      "1": [
+        420,
+        1320
+      ],
+      "2": [
+        420,
+        1320
+      ],
+      "3": [
+        420,
+        1320
+      ],
+      "4": [
+        420,
+        1320
+      ],
+      "5": [
+        420,
+        1320
+      ],
+      "6": [
+        420,
+        1320
+      ]
+    },
+    "description": "Palestinian café; community events and evening hours.",
+    "access": "No-purchase policy not confirmed; see venue for special hours.",
+    "url": "https://www.nabalacafe.com/coffee",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "eventsUrl": "https://www.nabalacafe.com/events",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "clarendon",
+    "name": "Clarendon Community Center fieldhouse",
+    "area": "Uptown",
+    "address": "4501 N Clarendon Ave 60640, Chicago, IL",
+    "category": "Fieldhouse",
+    "cost": "check",
+    "hours": {
+      "0": [],
+      "1": [
+        540,
+        1320
+      ],
+      "2": [
+        540,
+        1320
+      ],
+      "3": [
+        540,
+        1320
+      ],
+      "4": [
+        540,
+        1320
+      ],
+      "5": [
+        540,
+        1320
+      ],
+      "6": [
+        540,
+        1020
+      ]
+    },
+    "description": "Park District indoor community and recreation facility.",
+    "access": "Building hours only; ask staff whether casual lobby seating is permitted. Programs may require fees or registration.",
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/clarendon-community-center-park",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "chase",
+    "name": "Chase Park fieldhouse",
+    "area": "Uptown / Ravenswood",
+    "address": "4701 N Ashland Ave 60640, Chicago, IL",
+    "category": "Fieldhouse",
+    "cost": "check",
+    "hours": {
+      "0": [
+        480,
+        960
+      ],
+      "1": [
+        390,
+        1320
+      ],
+      "2": [
+        390,
+        1320
+      ],
+      "3": [
+        390,
+        1320
+      ],
+      "4": [
+        390,
+        1320
+      ],
+      "5": [
+        390,
+        1320
+      ],
+      "6": null
+    },
+    "description": "Indoor recreation and community programs.",
+    "access": "Ask about casual indoor access. Saturday hours are inconsistent on official site; check first.",
+    "url": "https://www.chicagoparkdistrict.com/parks-facilities/chase-salmon-park",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "ccc",
+    "name": "Chicago Cultural Center",
+    "area": "Loop",
+    "address": "78 E Washington St 60602, Chicago, IL",
+    "category": "Arts & culture",
+    "cost": "free",
+    "hours": {
+      "0": [
+        600,
+        1020
+      ],
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "description": "Historic interiors, rotating exhibitions and free cultural programming.",
+    "access": "Free admission; public events have their own schedules. Holiday closures possible.",
+    "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/ccc.html",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "design",
+    "name": "Design Museum of Chicago",
+    "area": "Loop",
+    "address": "72 E Randolph St 60601, Chicago, IL",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [
+        600,
+        1020
+      ],
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "description": "Rotating design exhibitions in Expo 72.",
+    "access": "Free public gallery; installation closures possible.",
+    "url": "https://www.designchicago.org/visitor-information",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "hoursSource": "https://www.designchicago.org/access-information",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "poetry",
+    "name": "Poetry Foundation",
+    "area": "River North",
+    "address": "61 W Superior St 60654, Chicago, IL",
+    "category": "Arts & culture",
+    "cost": "free",
+    "hours": null,
+    "description": "Poetry library, exhibitions, readings and literary programming.",
+    "access": "Free public access; check current gallery and library hours.",
+    "url": "https://www.poetryfoundation.org/visit",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "newberry",
+    "name": "Newberry Library — exhibition galleries",
+    "area": "Gold Coast",
+    "address": "60 W Walton St 60610, Chicago, IL",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [
+        600,
+        1140
+      ],
+      "3": [
+        600,
+        1140
+      ],
+      "4": [
+        600,
+        1140
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "description": "Rare books, maps, history and rotating exhibitions.",
+    "access": "Gallery hours only; research reading rooms have separate requirements.",
+    "url": "https://www.newberry.org/visit",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "closures": [
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02"
+    ],
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "dpam",
+    "name": "DePaul Art Museum",
+    "area": "Lincoln Park",
+    "address": "935 W Fullerton Ave 60614, Chicago, IL",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [
+        660,
+        1020
+      ],
+      "1": [],
+      "2": [],
+      "3": [
+        660,
+        1140
+      ],
+      "4": [
+        660,
+        1140
+      ],
+      "5": [
+        660,
+        1020
+      ],
+      "6": [
+        660,
+        1020
+      ]
+    },
+    "description": "University art museum open to everyone.",
+    "access": "Free admission; check academic holiday and installation closures.",
+    "url": "https://resources.depaul.edu/art-museum/visit/Pages/default.aspx",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "mexican",
+    "name": "National Museum of Mexican Art",
+    "area": "Pilsen",
+    "address": "1852 W 19th St 60608, Chicago, IL",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [
+        600,
+        1020
+      ],
+      "1": [],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "description": "Mexican art and culture; sensory bags available on request.",
+    "access": "Free admission; wheelchair-accessible galleries.",
+    "url": "https://nationalmuseumofmexicanart.org/visit/?lang=en",
+    "amenities": [
+      "Step-free access"
+    ],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "puerto",
+    "name": "National Museum of Puerto Rican Arts & Culture",
+    "area": "Humboldt Park",
+    "address": "3015 W Division St 60622, Chicago, IL",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": null,
+      "6": [
+        600,
+        840
+      ]
+    },
+    "description": "Puerto Rican art, history and culture.",
+    "access": "Free admission; Friday hours conflict on official site; confirm before visiting.",
+    "url": "https://nmprac.org/visit-us/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "smart",
+    "name": "Smart Museum of Art",
+    "area": "Hyde Park",
+    "address": "5550 S Greenwood Ave 60637, Chicago, IL",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [
+        600,
+        990
+      ],
+      "1": [],
+      "2": [
+        600,
+        990
+      ],
+      "3": [
+        600,
+        990
+      ],
+      "4": [
+        600,
+        990
+      ],
+      "5": [
+        600,
+        990
+      ],
+      "6": [
+        600,
+        990
+      ]
+    },
+    "description": "University of Chicago art museum.",
+    "access": "Free and open to all; check exhibition changes and university closures.",
+    "url": "https://smartmuseum.uchicago.edu/visit/directions/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "mocp",
+    "name": "Museum of Contemporary Photography",
+    "area": "South Loop",
+    "address": "600 S Michigan Ave 60605, Chicago, IL",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": null,
+    "description": "Photography exhibitions; Harrison Red Line nearby.",
+    "access": "Free admission; published closing times not available in retrieved page.",
+    "url": "https://www.mocp.org/visit/",
+    "amenities": [
+      "Restroom",
+      "Step-free access"
+    ],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "lpc",
+    "name": "Lincoln Park Conservatory",
+    "area": "Lincoln Park",
+    "address": "2391 N Stockton Dr 60614, Chicago, IL",
+    "category": "Conservatory",
+    "cost": "reservation",
+    "hours": {
+      "0": [
+        600,
+        990
+      ],
+      "1": [],
+      "2": [],
+      "3": [
+        600,
+        990
+      ],
+      "4": [
+        600,
+        990
+      ],
+      "5": [
+        600,
+        990
+      ],
+      "6": [
+        600,
+        990
+      ]
+    },
+    "description": "Warm indoor gardens and quiet plant collections.",
+    "access": "Free timed ticket; advance reservation recommended. Fern Room has stairs.",
+    "url": "https://lincolnparkconservancy.org/plan-a-visit/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "gpc",
+    "name": "Garfield Park Conservatory",
+    "area": "East Garfield Park",
+    "address": "300 N Central Park Ave 60624, Chicago, IL",
+    "category": "Conservatory",
+    "cost": "conditional",
+    "hours": {
+      "0": [
+        600,
+        1020
+      ],
+      "1": [
+        600,
+        1020
+      ],
+      "2": [],
+      "3": [
+        600,
+        1200
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "description": "Large indoor botanical gardens near Green Line.",
+    "access": "Free for Chicago residents with proof; Museums for All also available with eligible card. Ticket required; last entry earlier than closing.",
+    "url": "https://garfieldconservatory.org/visit/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "lastEntry": 45,
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "navy",
+    "name": "Navy Pier — indoor public areas",
+    "area": "Streeterville",
+    "address": "600 E Grand Ave 60611, Chicago, IL",
+    "category": "Public atrium",
+    "cost": "free",
+    "hours": {
+      "0": [
+        660,
+        1200
+      ],
+      "1": [
+        660,
+        1200
+      ],
+      "2": [
+        660,
+        1200
+      ],
+      "3": [
+        660,
+        1200
+      ],
+      "4": [
+        660,
+        1200
+      ],
+      "5": [
+        660,
+        1320
+      ],
+      "6": [
+        660,
+        1320
+      ]
+    },
+    "description": "Indoor public concourses, food court and seasonal events.",
+    "access": "Free general admission; attractions and food may cost. Seasonal hours only through Dec 31, 2026.",
+    "url": "https://navypier.org/plan-your-visit/hours-and-admission/",
+    "amenities": [
+      "Wi-Fi",
+      "Seating",
+      "Charging stations"
+    ],
+    "checked": "2026-12-07",
+    "hoursUntil": "2026-12-31",
+    "hoursSource": "https://navypier.org/plan-your-visit/",
+    "region": "city",
+    "modes": []
+  },
+  {
+    "id": "evanston-art",
+    "name": "Evanston Art Center",
+    "area": "Evanston · North Shore",
+    "address": "1717 Central St, Evanston, IL 60201",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [
+        540,
+        960
+      ],
+      "1": [
+        540,
+        1080
+      ],
+      "2": [
+        540,
+        1080
+      ],
+      "3": [
+        540,
+        1080
+      ],
+      "4": [
+        540,
+        1080
+      ],
+      "5": [
+        540,
+        1020
+      ],
+      "6": [
+        540,
+        960
+      ]
+    },
+    "description": "Contemporary art exhibitions, artist talks and receptions.",
+    "access": "Galleries free; classes may cost. Holiday closures apply.",
+    "url": "https://www.evanstonartcenter.org/exhibitions",
+    "amenities": [
+      "Restroom",
+      "Step-free access"
+    ],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "Metra",
+      "CTA"
+    ],
+    "transit": "UP-N Central Street station, one block east; CTA Purple Line Central, four blocks west.",
+    "transitSource": "https://www.evanstonartcenter.org/contact-us",
+    "closures": [
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-31",
+      "2027-01-01"
+    ]
+  },
+  {
+    "id": "block-museum",
+    "name": "Block Museum of Art & Living Room",
+    "area": "Evanston · North Shore",
+    "address": "40 Arts Circle Dr, Evanston, IL 60208",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": null,
+    "description": "Northwestern art galleries, free cinema and a lounge with study seating.",
+    "access": "Exhibitions closed Dec 7–Feb 2. Living Room only Dec 7–11 and weekdays Jan 4–Feb 2; galleries reopen Feb 3. Check lounge access/amenities during the break. Film times vary.",
+    "url": "https://www.blockmuseum.northwestern.edu/visit/",
+    "amenities": [
+      "Wi-Fi",
+      "Seating"
+    ],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "Metra",
+      "CTA",
+      "Pace"
+    ],
+    "transit": "UP-N Davis station: venue estimates a 15–20 minute walk. Pace 250/Pulse Dempster connects to Davis; CTA Purple Line Davis also serves downtown.",
+    "transitSource": "https://www.blockmuseum.northwestern.edu/visit/parking-directions.html",
+    "transitSource2": "https://www.pacebus.com/route/250",
+    "scheduleRanges": [
+      {
+        "start": "2026-12-07",
+        "end": "2026-12-11",
+        "hours": {
+          "0": [],
+          "1": [
+            600,
+            1020
+          ],
+          "2": [
+            600,
+            1020
+          ],
+          "3": [
+            600,
+            1020
+          ],
+          "4": [
+            600,
+            1020
+          ],
+          "5": [
+            600,
+            1020
+          ],
+          "6": []
+        }
+      },
+      {
+        "start": "2026-12-12",
+        "end": "2027-01-03",
+        "hours": {
+          "0": [],
+          "1": [],
+          "2": [],
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        }
+      },
+      {
+        "start": "2027-01-04",
+        "end": "2027-02-02",
+        "hours": {
+          "0": [],
+          "1": [
+            600,
+            1020
+          ],
+          "2": [
+            600,
+            1020
+          ],
+          "3": [
+            600,
+            1020
+          ],
+          "4": [
+            600,
+            1020
+          ],
+          "5": [
+            600,
+            1020
+          ],
+          "6": []
+        }
+      },
+      {
+        "start": "2027-02-03",
+        "end": "2027-06-06",
+        "hours": {
+          "0": [
+            720,
+            1020
+          ],
+          "1": [],
+          "2": [],
+          "3": [
+            720,
+            1200
+          ],
+          "4": [
+            720,
+            1200
+          ],
+          "5": [
+            720,
+            1200
+          ],
+          "6": [
+            720,
+            1020
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "noyes-gallery",
+    "name": "Noyes Art Gallery",
+    "area": "Evanston · North Shore",
+    "address": "927 Noyes St, Evanston, IL 60201",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [],
+      "1": [
+        600,
+        1080
+      ],
+      "2": [
+        600,
+        1080
+      ],
+      "3": [
+        600,
+        1080
+      ],
+      "4": [
+        600,
+        1080
+      ],
+      "5": [
+        600,
+        1080
+      ],
+      "6": []
+    },
+    "description": "Community arts gallery on two floors.",
+    "access": "Free gallery admission; classes and performances may have separate fees.",
+    "url": "https://www.cityofevanston.org/departments/prcs/facilities/noyes_cultural_arts_center/the_noyes_art_gallery/index.php",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "CTA"
+    ],
+    "transit": "CTA Purple Line Noyes station, close to the arts center.",
+    "transitSource": "https://www.transitchicago.com/station/noye/"
+  },
+  {
+    "id": "highland-art",
+    "name": "The Art Center Highland Park",
+    "area": "Highland Park · North Shore",
+    "address": "1957 Sheridan Rd, Highland Park, IL 60035",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [],
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "description": "Rotating visual art exhibitions and community arts programming.",
+    "access": "Galleries free; Sunday by appointment only; classes may cost.",
+    "url": "https://theartcenterhp.org/faq/",
+    "amenities": [
+      "Step-free access"
+    ],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "Metra"
+    ],
+    "transit": "UP-N Highland Park station, approximately 3.5 blocks.",
+    "transitSource": "https://theartcenterhp.org/faq/",
+    "hoursSource": "https://theartcenterhp.org/propose-an-exhibition/"
+  },
+  {
+    "id": "des-plaines-history",
+    "name": "Des Plaines History Center",
+    "area": "Des Plaines · Northwest suburbs",
+    "address": "781 Pearson St, Des Plaines, IL 60016",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [],
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": []
+    },
+    "description": "Local history exhibits and community programs.",
+    "access": "Visitor center free; Kinder House tours $5 by appointment. Second Sunday 10 AM–2 PM; verify special hours.",
+    "url": "https://www.desplaineshistory.org/visit",
+    "amenities": [
+      "Step-free access"
+    ],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "Metra",
+      "Pace"
+    ],
+    "transit": "UP-NW Des Plaines station, one block south. Pace 208, 250 and Pulse Dempster connect to the station.",
+    "transitSource": "https://www.pacebus.com/route/250",
+    "monthly": [
+      {
+        "weekday": 0,
+        "ordinal": 2,
+        "hours": [
+          600,
+          840
+        ]
+      }
+    ],
+    "transitSource2": "https://www.desplaineshistory.org/visit"
+  },
+  {
+    "id": "oak-park-conservatory",
+    "name": "Oak Park Conservatory",
+    "area": "Oak Park · West suburbs",
+    "address": "615 Garfield St, Oak Park, IL 60304",
+    "category": "Conservatory",
+    "cost": "free",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "description": "Three indoor plant rooms and seasonal gardens.",
+    "access": "Free admission; $5 donation suggested, not required. Registration only for groups of 10+.",
+    "url": "https://oakparkconservatory.org/admission/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "CTA",
+      "Metra",
+      "Pace"
+    ],
+    "transit": "CTA Blue Line Oak Park; or UP-W Oak Park station then Pace 311 (Oak Park/Garfield).",
+    "transitSource": "https://nita.illinois.gov/blog/2026/04/15/how-to-use-transit-to-enjoy-spring-in-the-chicago-region",
+    "closures": [
+      "2026-12-25",
+      "2027-01-01"
+    ],
+    "dateHours": {
+      "2026-12-24": [
+        600,
+        720
+      ]
+    }
+  },
+  {
+    "id": "elmhurst-history",
+    "name": "Elmhurst History Museum",
+    "area": "Elmhurst · West suburbs",
+    "address": "120 E Park Ave, Elmhurst, IL 60126",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [
+        780,
+        1020
+      ],
+      "1": [],
+      "2": [
+        780,
+        1020
+      ],
+      "3": [
+        780,
+        1020
+      ],
+      "4": [
+        780,
+        1020
+      ],
+      "5": [
+        780,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "description": "Regional history exhibitions inside the Glos Mansion.",
+    "access": "Free admission; suggested $5 donation is optional. Some tours cost.",
+    "url": "https://www.elmhursthistory.org/visit-us/",
+    "amenities": [
+      "Step-free access"
+    ],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "Metra"
+    ],
+    "transit": "UP-W Elmhurst station, half a block east of the station.",
+    "transitSource": "https://www.elmhursthistory.org/visit-us/",
+    "closures": [
+      "2026-12-24",
+      "2026-12-25",
+      "2027-01-01"
+    ]
+  },
+  {
+    "id": "dupage-history",
+    "name": "DuPage County Historical Museum",
+    "area": "Wheaton · West suburbs",
+    "address": "102 E Wesley St, Wheaton, IL 60187",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [
+        720,
+        960
+      ],
+      "1": [
+        510,
+        990
+      ],
+      "2": [
+        510,
+        990
+      ],
+      "3": [
+        510,
+        990
+      ],
+      "4": [
+        510,
+        990
+      ],
+      "5": [
+        510,
+        990
+      ],
+      "6": [
+        720,
+        960
+      ]
+    },
+    "description": "Regional history exhibits in a historic building.",
+    "access": "Free entry; donation suggested. Guided tours and some programs cost.",
+    "url": "https://dupagemuseum.org/visit/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "Metra"
+    ],
+    "transit": "UP-W downtown Wheaton station; walk toward Main and Wesley streets.",
+    "transitSource": "https://wheaton.il.us/393/Transportation-Traffic",
+    "closures": [
+      "2026-12-24",
+      "2026-12-25",
+      "2027-01-01"
+    ],
+    "dateHours": {
+      "2026-12-31": [
+        510,
+        720
+      ]
+    }
+  },
+  {
+    "id": "lockport-gallery",
+    "name": "Illinois State Museum — Lockport Gallery",
+    "area": "Lockport · Southwest suburbs",
+    "address": "201 W 10th St, Lockport, IL 60441",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [
+        540,
+        990
+      ],
+      "3": [
+        540,
+        990
+      ],
+      "4": [
+        540,
+        990
+      ],
+      "5": [
+        540,
+        990
+      ],
+      "6": [
+        540,
+        990
+      ]
+    },
+    "description": "Rotating Illinois art and cultural exhibitions.",
+    "access": "Free entry; groups of 8+ call ahead. Verify return transportation; Pace service is limited.",
+    "url": "https://www.illinoisstatemuseum.org/welcome-ism-lockport-gallery.html",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "Metra",
+      "Pace"
+    ],
+    "transit": "Rock Island to Joliet, then Pace 834 to State/10th. Check weekday service and return trips; do not assume Saturday bus service.",
+    "transitSource": "https://nita.illinois.gov/blog/2026/09/17/how-to-use-transit-to-explore-museums-in-the-chicago-region",
+    "transitSource2": "https://www.pacebus.com/route/834",
+    "closures": [
+      "2026-12-25",
+      "2027-01-01"
+    ]
+  },
+  {
+    "id": "aurora-pierce",
+    "name": "David L. Pierce Art & History Center",
+    "area": "Aurora · Fox Valley",
+    "address": "20 E Downer Pl, Aurora, IL 60505",
+    "category": "Gallery / museum",
+    "cost": "free",
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [
+        720,
+        960
+      ],
+      "4": [
+        720,
+        960
+      ],
+      "5": [
+        720,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "description": "History exhibitions and public art galleries in downtown Aurora.",
+    "access": "Free admission; donations optional. First Friday evening events 6–9 PM; check event calendar for changes.",
+    "url": "https://aurorahistory.org/visit/david-l-pierce-art-history-center/",
+    "amenities": [],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "Metra"
+    ],
+    "transit": "BNSF Aurora Transportation Center; walk into downtown.",
+    "transitSource": "https://auroradowntown.org/plan-your-visit/"
+  },
+  {
+    "id": "wilmette-bahai",
+    "name": "Bahá’í House of Worship — Welcome Center",
+    "area": "Wilmette · North Shore",
+    "address": "100 Linden Ave, Wilmette, IL 60091",
+    "category": "Quiet / reflection",
+    "cost": "free",
+    "hours": {
+      "0": [
+        600,
+        1080
+      ],
+      "1": [
+        600,
+        1080
+      ],
+      "2": [
+        600,
+        1080
+      ],
+      "3": [
+        600,
+        1080
+      ],
+      "4": [
+        600,
+        1080
+      ],
+      "5": [
+        600,
+        1080
+      ],
+      "6": [
+        600,
+        1080
+      ]
+    },
+    "description": "Quiet reflection, a visitor center with a film and a Fireside Room; temple auditorium open 6 AM–6 PM.",
+    "access": "Free, open to all beliefs or none. Respect quiet and visitor guidelines. Check winter access; restrooms available during Welcome Center hours.",
+    "url": "https://www.bahai.us/bahai-temple-welcome/bahai-temple/",
+    "amenities": [
+      "Restroom",
+      "Seating"
+    ],
+    "checked": "2026-12-07",
+    "region": "suburb",
+    "modes": [
+      "CTA",
+      "Pace"
+    ],
+    "transit": "CTA Purple Line Linden, or Pace 421, 422 or 423 nearby; verify route operating days.",
+    "transitSource": "https://nita.illinois.gov/blog/2026/09/17/how-to-use-transit-to-explore-museums-in-the-chicago-region"
+  }
+]

@@ -1,0 +1,26 @@
+const fs=require('fs'), assert=require('node:assert/strict');
+const html=fs.readFileSync('index.html','utf8');
+const nodes={snapshot:{textContent:html.split('id="snapshot" type="application/json">')[1].split('</script>')[0]}};
+const storage={};
+global.window={addEventListener(){}};
+global.localStorage={getItem:k=>storage[k],setItem:(k,v)=>storage[k]=v};
+global.document={getElementById:id=>nodes[id]??={}};
+eval(fs.readFileSync('engine.js','utf8')+'\n'+html.split('<script>')[1].split("let mode='day'")[0]+`
+syncMeals();
+assert.deepEqual(data.meals,JSON.parse(fs.readFileSync('meals.json')));
+assert.equal(data.meals.length,21);
+const cfg={date:'2026-12-16',conditional:true,region:'city'};
+const ubc=()=>candidates(data,cfg).find(x=>x.id==='ubc');
+assert.equal(ubc().fixed,540);
+assert.equal(ubc().duration,30);
+assert.equal(fit(ubc(),541,900),null);
+cfg.conditional=false;assert.equal(ubc(),undefined);
+cfg.conditional=true;
+const saved=BASE.find(x=>x.id==='ubc');
+const newMeal={...saved,id:'lead-test',name:'Sample',address:'1234 Test Street'};
+storage['meal-custom-nh-v2']=JSON.stringify([{...saved,name:'Corrected'},newMeal,{...saved,id:'pgm'}]);
+syncMeals();syncMeals();assert.equal(data.meals.length,22);assert.equal(ubc().name,'Corrected');
+storage['meal-custom-nh-v2']='[]';syncMeals();assert.equal(data.meals.length,21);
+put('mealImport',[newMeal]);syncMeals();assert.equal(data.meals.length,22);
+console.log('Planner timing, access, local sync, exclusions, removal and backup passed');
+`);
